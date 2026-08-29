@@ -4,8 +4,8 @@
 
 ## Laboratoris
 
-- Lab 1 - Nota: 9
-- Lab 2 - Nota: 7
+- [Lab 1](waslab01) - Nota: 9
+- [Lab 2](waslab02) - Nota: 7
 - [Lab 3](waslab03) - Nota: 10
 - Lab 4 - Nota: 9
 

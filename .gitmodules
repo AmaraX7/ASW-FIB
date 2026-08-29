@@ -1,3 +1,9 @@
 [submodule "waslab03"]
 	path = waslab03
 	url = https://github.com/AmaraX7/waslab03.git
+[submodule "waslab01"]
+	path = waslab01
+	url = https://github.com/AmaraX7/waslab01.git
+[submodule "waslab02"]
+	path = waslab02
+	url = https://github.com/AmaraX7/waslab02.git
