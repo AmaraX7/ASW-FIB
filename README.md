@@ -10,7 +10,6 @@
 
 ## Projecte
 
-- Lliurament 1 - Nota: 9,5
-- Lliurament 2 - Nota: 8,93
-- Lliurament 3 - Nota: 9,61
-
+- [Lliurament 1](https://github.com/AmaraX7/projecte-asw) - Nota: 9,5
+- [Lliurament 2](https://github.com/AmaraX7/projecte-asw) - Nota: 8,93
+- [Lliurament 3](https://github.com/AmaraX7/projecte-asw) - Nota: 9,61
